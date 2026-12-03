@@ -1,0 +1,26 @@
+; Three Kingdoms Hold'em prototype — Godot 4.6
+config_version=5
+
+[application]
+config/name="三国牌局 · 技能德州扑克"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://assets/icon.svg"
+
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/window_width_override=1440
+window/size/window_height_override=810
+window/size/min_width=1280
+window/size/min_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.036, 0.055, 0.063, 1)
+
+[gui]
+theme/default_font_multichannel_signed_distance_field=true
